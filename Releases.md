@@ -46,6 +46,7 @@ Prerequisites:
 * Microsoft Speech Platform Runtime, version 10.2  [32bit](http://download.microsoft.com/download/3/5/1/351B3C70-B7F4-4F86-94EA-5AECC3AB6B5C/x86/SpeechPlatformRuntime.msi)[64bit](http://download.microsoft.com/download/3/5/1/351B3C70-B7F4-4F86-94EA-5AECC3AB6B5C/x64/SpeechPlatformRuntime.msi) (if you use a 64bit system install both)
 * Microsoft Speech Platform - Software Development Kit, version 10.2 [32bit](http://download.microsoft.com/download/1/7/7/177963E6-9F59-4497-AB55-1DCBB7139ACF/x86/MicrosoftSpeechPlatformSDK.msi) [64bit](http://download.microsoft.com/download/1/7/7/177963E6-9F59-4497-AB55-1DCBB7139ACF/x64/MicrosoftSpeechPlatformSDK.msi)
 *[ Kinect for Windows Language Pack, version 0.9](http://go.microsoft.com/fwlink/?LinkId=220942)
+
 ### [ milestone-0.1.2](https://code.google.com/a/eclipselabs.org/p/jnect/issues/list?can=1&q=milestone=0.1.2)
 
 ### [milestone-0.1.1](https://code.google.com/a/eclipselabs.org/p/jnect/issues/list?can=1&q=milestone=0.1.1)
