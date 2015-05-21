@@ -37,6 +37,7 @@ New Features:
 * New EMFStore-Recording/Replaying demo using the BodyProvider-Extension Point. The movement will be recorded and can be replayed using EMFStore.
 * New Speech Control Demo. Eclipse can be controlled by speech saying the Eclipse-Commands out loud.
 * New GEF-Diagram Editing Demo. Shows the possibility to edit GEF-diagrams (here an edited example from the GEF-SDK) using the Kinect bodytracking.
+
 ### [milestone-0.1.3](https://code.google.com/a/eclipselabs.org/p/jnect/issues/list?can=1&q=milestone=0.1.3)
 
 Prerequisites:
