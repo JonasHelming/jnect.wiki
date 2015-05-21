@@ -8,4 +8,4 @@ Click [here](https://github.com/JonasHelming/jnect.wiki.git) for installation de
 
 In our [wiki](https://github.com/JonasHelming/jnect.wiki.git)you can find more information about jnect.
 
-===New and Noteworthy===
+[===New and Noteworthy===](https://github.com/JonasHelming/jnect.wiki.git)
