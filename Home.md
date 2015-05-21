@@ -4,7 +4,7 @@ Please visit this forum to give us feedback.
 
 https://youtu.be/iJHR45u0wmo
 
-Click [here](https://github.com/JonasHelming/jnect.wiki.git) for installation details.
+Click [here](https://github.com/JonasHelming/jnect/wiki/Installation) for installation details.
 
 In our [wiki](https://github.com/JonasHelming/jnect.wiki.git)you can find more information about jnect.
 
