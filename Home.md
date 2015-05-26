@@ -6,6 +6,5 @@ https://youtu.be/iJHR45u0wmo
 
 Click [here](https://github.com/JonasHelming/jnect/wiki/Installation) for installation details.
 
-In our [wiki](https://github.com/JonasHelming/jnect.wiki.git)you can find more information about jnect.
 
 [===New and Noteworthy===](https://github.com/JonasHelming/jnect/wiki/Releases)
