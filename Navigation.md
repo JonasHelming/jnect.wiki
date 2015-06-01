@@ -8,7 +8,7 @@
 * [Code examples](https://github.com/JonasHelming/jnect/wiki/Code-Examples)
 * [Code example e4](https://github.com/JonasHelming/jnect/wiki/CodeExampleE4)
 * [Creating a new build](https://github.com/JonasHelming/jnect/wiki/BuildingJnectWithTycho)
-* C# and JNI4NET
+* [C# an JNI4NET](https://github.com/JonasHelming/jnect/wiki/CSharpSource)
 
 Please visit this forum to give us feedback.
 
