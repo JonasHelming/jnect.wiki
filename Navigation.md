@@ -4,7 +4,7 @@
 * [Releases](https://github.com/JonasHelming/jnect/wiki/Releases)
 * [Demos](https://github.com/JonasHelming/jnect/wiki/Demonstrations)
 * [jnect and Eclipse e4](https://github.com/JonasHelming/jnect/wiki/JnectAndE4)
-* Tutorial: Create a new jnect project
+* [Tutorial: Create a new jnect project](https://github.com/JonasHelming/jnect/wiki/RightHandTrackerTutorial)
 * Code examples
 * Code exmaple e4
 * Creating a new build
