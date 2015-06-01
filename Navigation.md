@@ -3,7 +3,7 @@
 * [Installation](https://github.com/JonasHelming/jnect/wiki/Installation)
 * [Releases](https://github.com/JonasHelming/jnect/wiki/Releases)
 * [Demos](https://github.com/JonasHelming/jnect/wiki/Demonstrations)
-* jnect and Eclipse e4
+* [jnect and Eclipse e4](https://github.com/JonasHelming/jnect/wiki/JnectAndE4)
 * Tutorial: Create a new jnect project
 * Code examples
 * Code exmaple e4
