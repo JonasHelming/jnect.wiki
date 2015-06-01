@@ -7,7 +7,7 @@
 * [Tutorial: Create a new jnect project](https://github.com/JonasHelming/jnect/wiki/RightHandTrackerTutorial)
 * [Code examples](https://github.com/JonasHelming/jnect/wiki/Code-Examples)
 * [Code example e4](https://github.com/JonasHelming/jnect/wiki/CodeExampleE4)
-* Creating a new build
+* [Creating a new build](https://github.com/JonasHelming/jnect/wiki/BuildingJnectWithTycho)
 * C# and JNI4NET
 
 Please visit this forum to give us feedback.
