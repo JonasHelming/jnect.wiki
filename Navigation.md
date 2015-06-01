@@ -6,7 +6,7 @@
 * [jnect and Eclipse e4](https://github.com/JonasHelming/jnect/wiki/JnectAndE4)
 * [Tutorial: Create a new jnect project](https://github.com/JonasHelming/jnect/wiki/RightHandTrackerTutorial)
 * [Code examples](https://github.com/JonasHelming/jnect/wiki/Code-Examples)
-* Code exmaple e4
+* [Code example e4](https://github.com/JonasHelming/jnect/wiki/CodeExampleE4)
 * Creating a new build
 * C# and JNI4NET
 
