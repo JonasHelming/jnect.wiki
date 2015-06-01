@@ -1,4 +1,4 @@
-* Features
+* [Features](https://github.com/JonasHelming/jnect/wiki/Features)
 * Download
 * Installation
 * Releases
