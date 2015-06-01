@@ -1,5 +1,5 @@
 * [Features](https://github.com/JonasHelming/jnect/wiki/Features)
-* Download
+* [Download](https://github.com/JonasHelming/jnect/wiki/Download)
 * Installation
 * Releases
 * Demos
