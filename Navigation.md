@@ -1,6 +1,6 @@
 * [Features](https://github.com/JonasHelming/jnect/wiki/Features)
 * [Download](https://github.com/JonasHelming/jnect/wiki/Download)
-* Installation
+* [Installation](https://github.com/JonasHelming/jnect/wiki/Installation)
 * Releases
 * Demos
 * jnect and Eclipse e4
