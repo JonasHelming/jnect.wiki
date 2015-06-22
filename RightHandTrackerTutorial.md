@@ -1,15 +1,15 @@
 1. To install jnect follow the steps described in Installation. For this tutorial it is sufficient to install the Jnect API Feature.
 
 2. In order to create a new plugin right click in Package Explorer -> New -> Other... -> Plug-in Development -> Plug-in Project
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/01.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/01.png)
 
 Enter a project name, click next and then on finish.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/02.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/02.png)
 
 3. Our plugin is going to use jnect. To achieve this open the MANIFEST.MF in the META-INF directory and go to Dependencies. Click on Add... and search for org.jnect.core. Select it and click OK. We are now able to use the funcionality of the org.jnect.core plugin.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/03.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/03.png)
 
 4. Our application is going to print the current location of the right hand to the console everytime a position change is detected by the Kinect. In order to do this we will create a class with two methods. printRightHandPosition() will start the Kinect and the skeleton tracking. Moreover it registers an adapter to the right hand which will print the location everytime notifyChanged is called. The stop()-method will only stop the Kinect.
 
@@ -92,35 +92,35 @@ public class StartStopHandler extends AbstractHandler {
 }
 6. Now we're going to add the button to the menubar. Open the MANIFEST.MF again and go to Extensions. Click on Add... and search for org.eclipse.ui.commands in the Extension Point Filter. Select it and click on Finish.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/04.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/04.png)
 
 Right click on org.eclipse.ui.commands and create a new command.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/05.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/05.png)
 
 Enter id, name and select the defaultHandler.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/06.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/06.png)
 
 Now click on Add... again and select org.eclipse.ui.menus.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/07.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/07.png)
 
 Right click, create a new menuContribution and enter the following locationURI:
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/08.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/08.png)
 
 Right click on the menuContribution, create a new toolbar and enter an id:
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/09.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/09.png)
 
 Right click on the toolbar, create a new command and enter the id of our earlier created command as commandId:
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/10.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/10.png)
 
 7. That's it! Right click on your project and run it as an Eclipse Application. Click on Start/Stop.
 
-![](http://jnect.eclipselabs.org.codespot.com/git.wiki/images/rightHandTrackerTutorial/11.png)
+![](https://raw.githubusercontent.com/wiki/JonasHelming/jnect/images/11.png)
 
 Note that the position changes are not printed to the console of the new Eclipse instance, but to the old one!
 
